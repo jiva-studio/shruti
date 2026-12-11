@@ -33,7 +33,7 @@
     "@vue/eslint-config-typescript": "^14.9.0",
     "better-sqlite3": "^12.11.1",
     "dependency-cruiser": "^18.4.0",
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^3.2.1",
     "eslint-plugin-prettier": "^5.5.6",
@@ -42,7 +42,7 @@
     "knip": "^6.38.0",
     "prettier": "^3.9.9",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.1.11",
     "wrangler": "^4.103.0"
   }
